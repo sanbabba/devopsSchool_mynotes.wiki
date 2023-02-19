@@ -1,6 +1,7 @@
 This notes is for my personal use
 Link: https://github.com/devopsschool-training-notes/python-online-nov-2019/blob/master/FIRST
 
+
 Different ways of data types classification: 
 
 ![image](https://user-images.githubusercontent.com/6567692/219966451-4e7c6563-5a1b-463e-b398-ede56c5fab5c.png)
@@ -22,10 +23,25 @@ Different ways of data types classification:
 ![image](https://user-images.githubusercontent.com/6567692/219967610-b5f1dc8e-5e41-4f7a-94c1-9b12189c1390.png)
 
 
+![image](https://user-images.githubusercontent.com/6567692/219969013-9702d443-c10b-4b6e-8cda-9bbdacf2bdf0.png)
 
 
+![image](https://user-images.githubusercontent.com/6567692/219969145-64e1c7d2-e97f-4453-ae21-b61a670564b2.png)
 
+![image](https://user-images.githubusercontent.com/6567692/219969201-a5c41150-a604-4261-b967-7fcda7accc10.png)
 
+![image](https://user-images.githubusercontent.com/6567692/219969258-95a9ddf6-ffed-4331-af81-a7545fa3c414.png)
+![image](https://user-images.githubusercontent.com/6567692/219969308-83c3168e-cd0b-499e-9604-b777d4e7f1fc.png)
+![image](https://user-images.githubusercontent.com/6567692/219969345-a37f7a83-02bc-463f-9a55-85794cbe59f1.png)
+![image](https://user-images.githubusercontent.com/6567692/219969450-10c15433-fb76-4a6c-9901-abba4fe08cd2.png)
+
+![image](https://user-images.githubusercontent.com/6567692/219969480-5e9373ec-39cc-445b-9a94-d867cd40ff94.png)
+
+![image](https://user-images.githubusercontent.com/6567692/219969578-07aeb354-bab4-4ad9-96a2-1bcb98c6ee61.png)
+
+![image](https://user-images.githubusercontent.com/6567692/219969587-031f5552-f3a0-424c-87bc-6d988a57b685.png)
+![image](https://user-images.githubusercontent.com/6567692/219969604-8ecd885d-d6bc-4f89-9237-eabbeed9b071.png)
+![image](https://user-images.githubusercontent.com/6567692/219969627-693acc78-cb6f-47cd-9cbc-68cb15095523.png)
 
 
 
