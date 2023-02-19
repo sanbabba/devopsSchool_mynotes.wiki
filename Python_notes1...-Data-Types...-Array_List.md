@@ -1,4 +1,5 @@
 This notes is for my personal use
+Link: https://github.com/devopsschool-training-notes/python-online-nov-2019/blob/master/FIRST
 
 Different ways of data types classification: 
 
