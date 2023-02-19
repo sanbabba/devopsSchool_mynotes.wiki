@@ -1,5 +1,9 @@
 This notes is for my personal use
-Link: https://github.com/devopsschool-training-notes/python-online-nov-2019/blob/master/FIRST
+Link: 
+
+https://github.com/devopsschool-training-notes/python-online-nov-2019/blob/master/FIRST
+
+https://github.com/devopsschool-training-notes/python-online-nov-2019/blob/master/function.py
 
 
 Different ways of data types classification: 
@@ -43,11 +47,21 @@ Different ways of data types classification:
 ![image](https://user-images.githubusercontent.com/6567692/219969604-8ecd885d-d6bc-4f89-9237-eabbeed9b071.png)
 ![image](https://user-images.githubusercontent.com/6567692/219969627-693acc78-cb6f-47cd-9cbc-68cb15095523.png)
 
+![image](https://user-images.githubusercontent.com/6567692/219969870-26718643-03a5-45dd-85b0-3db8f5a322c7.png)
+
+![image](https://user-images.githubusercontent.com/6567692/219969984-140701f6-d0c7-4308-bfb6-599252378969.png)
+
+![image](https://user-images.githubusercontent.com/6567692/219970002-d719aca2-26c8-4687-a398-132b5f5b0e08.png)
+![image](https://user-images.githubusercontent.com/6567692/219970261-4fdb04a1-c24b-425e-b0c0-12da04992e32.png)
+
+Generator FUnction - Yield
+![image](https://user-images.githubusercontent.com/6567692/219970133-3fa2a55c-f5f2-4c95-8f80-e0916bf5459a.png)
+![image](https://user-images.githubusercontent.com/6567692/219970153-9c381583-6d0a-4fec-a401-79d5014a46d4.png)
 
 
+Class:
 
-
-
+![image](https://user-images.githubusercontent.com/6567692/219970455-72b7700a-50bd-49b3-b610-58a1421ab976.png)
 
 
 
