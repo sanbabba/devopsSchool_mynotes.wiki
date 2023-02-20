@@ -31,3 +31,8 @@ Constructors in python:
 
 ![image](https://user-images.githubusercontent.com/6567692/220035523-2b497aa9-3851-4933-9970-fdcb2794394f.png)
 
+![image](https://user-images.githubusercontent.com/6567692/220039448-ff6e00cf-a57a-442d-a188-0ec2e8276c11.png)
+
+Class Instances:
+![image](https://user-images.githubusercontent.com/6567692/220040115-aeaa35e5-47a4-4752-9086-b27560084aa8.png)
+
